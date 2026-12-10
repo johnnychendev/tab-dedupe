@@ -9,7 +9,7 @@ function normalize(url) {
   try {
     const u = new URL(url);
     if (u.protocol !== 'http:' && u.protocol !== 'https:') return null;
-    u.hash = '';
+    // Hash routes and their parameters can identify different pages.
     return u.href;
   } catch {
     return null;
